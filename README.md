@@ -8,6 +8,8 @@ I design, build, and operationalize critical systems across national payment inf
 
 I have more than 10 years of experience spanning banking, payments, POS infrastructure, regulated operations, distributed platforms, and the systems required to move complex technology safely into production.
 
+Before moving into national payment infrastructure, I served as **Lead Software Engineer at [Dahabshil Bank International (DBI)](https://dahabshilbank.com)**. That private-bank leadership experience gave me the institution-side perspective that still shapes how I design transaction systems, operational controls, and financial infrastructure.
+
 > I build operational infrastructure for emerging-market businesses, shaped by banking, payments, POS, reconciliation, settlement, and regulated-systems experience.
 
 [Personal website](https://abdulshakuraided.com) · [Forge Control](https://forgecontrol.co) · [Discuss a consulting mandate](mailto:consulting@abdulshakuraided.com)
@@ -17,6 +19,8 @@ I have more than 10 years of experience spanning banking, payments, POS infrastr
 ## One Operating Thesis
 
 ```text
+Private-bank systems and operational reality
+        ↓
 National payment rails
         ↓
 Participant and Core Banking integration
@@ -31,6 +35,22 @@ Payment-aware operating systems for businesses
 Payments and operations should not be treated as separate systems. The strongest platforms connect transaction movement with settlement awareness, reconciliation, reporting, governance, and the operational workflows around them.
 
 That thesis connects my work on national payment infrastructure with the platform I am building through Forge Control.
+
+---
+
+## Banking Engineering Leadership
+
+Before moving into national payment infrastructure, I served as **Lead Software Engineer at Dahabshil Bank International (DBI)**.
+
+Working inside a regulated private-bank environment grounded my approach to:
+
+- Transaction correctness and operational reliability
+- Financial controls and accounting discipline
+- Bank-side product and delivery context
+- Technical leadership in high-trust systems
+- The practical integration realities faced by financial institutions
+
+That foundation connects the full arc of my work: **private banking → national payment infrastructure → government payment services → payment-aware enterprise operations**.
 
 ---
 
