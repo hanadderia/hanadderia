@@ -80,7 +80,6 @@ An invoice-first P2G gateway connecting government revenue workflows to SIPS Con
 
 - Bill verification and controlled payment confirmation
 - Revenue-authority and account configuration
-- Reversals, callbacks, and reconciliation feeds
 - Idempotent financial processing and tamper-evident event history
 - Production security, observability, and operational guardrails
 
